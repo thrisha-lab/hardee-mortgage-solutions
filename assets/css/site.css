@@ -420,3 +420,85 @@ p{margin:0 0 1em}
 .rv .k i{width:10px;height:10px;border-radius:50%;display:inline-block}
 @media (max-width:640px){.rv .k{display:none}}
 @media print{.rv,.hdr{display:none}}
+
+/* =====================================================================
+   Header + homepage hero (reference layout)
+   Cream #F7F4EE, forest #174A2B, charcoal #171717, grey #777777
+   ===================================================================== */
+.hdr{padding:0;background:rgba(247,244,238,.96);pointer-events:auto}
+.hdr .wrap{background:transparent;border:0;border-radius:0;padding:0;min-height:88px;width:min(1440px,100% - 2*max(4vw,18px))}
+.hdr .logo b{color:#171717}
+.nav>ul{gap:6px}
+.nav a,.nav .nb{color:#171717;font-size:.95rem;font-weight:500;padding:10px 12px;border-radius:0;position:relative}
+.nav a:hover,.nav .nb:hover{background:none;color:#174A2B}
+.nav>ul>li>a[aria-current=page]{background:none;box-shadow:none}
+.nav>ul>li>a[aria-current=page]::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;background:#174A2B;border-radius:2px}
+.dd a{border-radius:10px}
+.dd a:hover{background:#F7F4EE;color:#174A2B}
+.btn-f{background:#174A2B;color:#fff;border-color:#174A2B;border-radius:12px}
+.btn-f:hover{background:#0f3820;color:#fff;border-color:#0f3820}
+.hdr-cta .btn-f{min-height:50px;padding:12px 22px;gap:10px;font-size:.95rem}
+.btn-f .arr{width:18px;height:18px}
+.menu-btn{border-radius:12px;background:#fff}
+@media (min-width:1300px) and (max-width:1439px){.nav>ul{gap:0}.nav a,.nav .nb{padding:10px 9px;font-size:.9rem}}
+@media (max-width:1299px){
+  .hdr .wrap{min-height:72px}
+  .nav{background:#F7F4EE}
+  .nav a,.nav .nb{padding:16px 6px;border-radius:0}
+  .nav>ul>li>a[aria-current=page]::after{display:none}
+  .nav a[aria-current=page]{text-decoration-color:#174A2B}
+}
+.nav .m-cta a.btn-p{background:#174A2B;color:#fff;border-color:#174A2B;border-radius:12px}
+.nav .m-cta a.btn-o{color:#174A2B;border-color:#174A2B;border-radius:12px}
+
+.hx2 .wrap{width:min(1440px,100% - 2*max(4vw,18px))}
+.hx2{position:relative;isolation:isolate;background:#F7F4EE;overflow:hidden;padding-bottom:clamp(28px,3vw,44px)}
+.hx2-in{position:relative;z-index:2;padding:clamp(48px,7vw,104px) 0 clamp(36px,4vw,56px)}
+.hx2 h1{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;font-size:clamp(2.7rem,.9rem + 5.6vw,7.4rem);line-height:.96;letter-spacing:-.045em;text-transform:uppercase;color:#171717;margin:0 0 clamp(26px,3vw,40px);text-wrap:initial}
+.hx2 h1 span{display:block;white-space:nowrap}
+.hx2 h1 .l2{padding-left:.5em}
+.hx2-lead{font-size:clamp(1.05rem,.95rem + .45vw,1.35rem);line-height:1.5;color:#777777;max-width:29ch;margin:0}
+.hx2-btns{display:flex;flex-wrap:wrap;gap:18px;margin-top:clamp(28px,3vw,44px)}
+.hbtn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;min-width:230px;padding:14px 28px;border-radius:12px;font:600 1rem/1 "Inter",system-ui,sans-serif;text-decoration:none;border:1.5px solid #174A2B;transition:background .2s,color .2s}
+.hbtn svg{width:18px;height:18px}
+.hbtn-p{background:#174A2B;color:#fff}
+.hbtn-p:hover{background:#0f3820;border-color:#0f3820;color:#fff}
+.hbtn-o{background:transparent;color:#171717}
+.hbtn-o:hover{background:#174A2B;color:#fff}
+.hx2-bg{position:absolute;z-index:1;top:0;right:0;bottom:0;width:min(72%,1400px)}
+.hx2-bg img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hx2-bg::before,.hx2-bg::after{content:"";position:absolute;inset:0;pointer-events:none}
+.hx2-bg::before{background:linear-gradient(90deg,#F7F4EE 0%,rgba(247,244,238,.92) 14%,rgba(247,244,238,.55) 30%,rgba(247,244,238,0) 52%)}
+.hx2-bg::after{background:linear-gradient(180deg,#F7F4EE 0%,rgba(247,244,238,.55) 14%,rgba(247,244,238,.18) 30%,rgba(247,244,238,0) 44%,rgba(247,244,238,0) 74%,rgba(247,244,238,.85) 100%)}
+.hx2-cats{position:relative;z-index:2;list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:14px 0}
+.hx2-cats li{display:flex}
+.hx2-cats li+li{border-left:1px solid rgba(23,74,43,.22)}
+.hx2-cats a{display:flex;align-items:center;gap:14px;padding:6px 30px;color:#171717;text-decoration:none;font-size:.95rem;font-weight:500;line-height:1.3}
+.hx2-cats li:first-child a{padding-left:0}
+.hx2-cats a:hover{color:#174A2B}
+.hx2-cats svg{width:32px;height:32px;color:#174A2B;stroke-width:1.5;flex:none}
+@media (max-width:1100px){
+  .hx2-bg{width:82%}
+  .hx2-bg::before{background:linear-gradient(90deg,#F7F4EE 0%,rgba(247,244,238,.94) 24%,rgba(247,244,238,.6) 44%,rgba(247,244,238,0) 66%)}
+}
+@media (max-width:760px){
+  .hx2{display:flex;flex-direction:column;padding-bottom:28px}
+  .hx2-in{padding:36px 0 28px}
+  .hx2 h1{font-size:clamp(2.4rem,11.5vw,4.4rem)}
+  .hx2 h1 .l2{padding-left:0}
+  .hx2-lead{max-width:none}
+  .hx2-btns{gap:12px}
+  .hbtn{flex:1 1 220px;min-width:0}
+  .hx2-bg{position:relative;width:auto;height:auto;aspect-ratio:16/10;margin:0 0 22px}
+  .hx2-bg::before{background:none}
+  .hx2-bg::after{background:linear-gradient(180deg,#F7F4EE 0%,rgba(247,244,238,0) 22%,rgba(247,244,238,0) 80%,#F7F4EE 100%)}
+  .hx2-cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+  .hx2-cats li,.hx2-cats li+li{border-left:0;border-top:1px solid rgba(23,74,43,.16)}
+  .hx2-cats li:nth-child(even){border-left:1px solid rgba(23,74,43,.16)}
+  .hx2-cats a,.hx2-cats li:first-child a{padding:14px 12px;gap:10px;font-size:.9rem}
+  .hx2-cats svg{width:26px;height:26px}
+}
+/* Gold H emblem logo (supplied artwork, shown unaltered) */
+.logo img{width:48px;height:48px;border-radius:50%;object-fit:contain;image-rendering:auto}
+.ftr .logo img{width:56px;height:56px}
+@media (max-width:760px){.hdr .logo img{width:42px;height:42px}}
